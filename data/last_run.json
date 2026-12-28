@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "date": "2026-12-21",
- "window_since": "2026-12-12",
+ "date": "2026-12-28",
+ "window_since": "2026-12-18",
  "queries": [
   {
    "name": "api: ts x audit (strong)",
@@ -11,26 +11,26 @@
   {
    "name": "api: ts x audit (weak)",
    "results": 150,
-   "newest": "2026-12-14"
+   "newest": "2026-12-19"
   },
   {
    "name": "api: tsfm x leakage/eval",
    "results": 150,
-   "newest": "2026-12-17"
+   "newest": "2026-12-24"
   },
   {
    "name": "api: fm x membership/pretraining-data",
    "results": 150,
-   "newest": "2026-12-18"
+   "newest": "2026-12-22"
   }
  ],
  "stats": {
   "source": "api",
   "queries": 4,
   "fetched": 537,
-  "in_window": 5,
-  "dropped_seen": 0,
-  "dropped_offtopic": 4,
-  "new": 1
+  "in_window": 7,
+  "dropped_seen": 1,
+  "dropped_offtopic": 3,
+  "new": 3
  }
 }
